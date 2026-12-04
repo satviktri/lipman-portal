@@ -1,4 +1,52 @@
 {
   "version": 1,
-  "contexts": []
+  "contexts": [
+    {
+      "approved": true,
+      "stage": "Fellows Review Round (Criteria)",
+      "rubricId": "e2892c73-8dbc-5f06-ac47-a769ad5916d5",
+      "min": 6,
+      "max": 42,
+      "direction": "higher",
+      "meaning": "team-consensus-overall",
+      "source": "criteria-assessments-20261204-v1",
+      "reviewIds": [
+        "67174bba-6b02-5ef3-82d9-abb44ec26c6a",
+        "02cb4b4e-07ab-59d8-8599-3a674919ba95",
+        "522a5bc1-b1f4-546d-9ed9-0b2e735164a6",
+        "72454098-82ea-5e55-a159-4274a87d31f4",
+        "aa4251e9-2e7e-5d82-bfb2-1bea5c5e809b",
+        "16e24563-1f5f-5a21-80fc-39fdbaaa83a7",
+        "62ccb46a-3698-5462-a52a-05eb113797b4",
+        "b47d74f3-9fb4-582b-9ea0-b7c403f4a9de",
+        "1ac597cd-8aef-5fa1-afcc-e72f2f8ad2c6",
+        "dcd62402-9c58-54ab-b367-55a684f0e2e7",
+        "00f99872-6e39-5c2a-895e-0ec2a95bc15f",
+        "139b1e62-4ef4-5f1b-8f27-11d32cc73bf7",
+        "c2933a12-855b-5572-900e-e962cdd2e4f6",
+        "9c9496ac-5952-5a95-9c14-cfe9c876750f",
+        "52cc8e06-a58c-5949-a46c-22d988afbe90",
+        "536ec35c-9ddd-5b71-aeda-0bae786a29aa",
+        "24f556e1-f40f-5b06-ab6a-b14dfc082e5e",
+        "bab844e1-d8c2-51ce-9d79-1f2fd278beea",
+        "b956143f-e0f0-5ace-ab25-10ad109fd20b",
+        "a752bfa5-8cf1-565a-b7d3-737383cc852c",
+        "40a16e93-37b7-51d5-87c7-a68e1ac20561",
+        "65ab6a05-8a5e-5172-9fcc-078fad60bc75",
+        "b671b73f-077e-551a-bfdf-9a39cfea46a0",
+        "ccd450a1-60de-559b-ae85-da0c26b7d8f9",
+        "16eb1052-94fe-5c8e-9107-2bf2e8c777c8",
+        "8dc45f6f-8342-57ef-95b4-dc389852bea1",
+        "8b0fff4f-39a6-5ef2-a732-fb4766c9d8e5",
+        "a3f5e723-38a0-5983-b99e-253d62851201",
+        "6613797e-644e-55f5-ae8c-5784f33666f3",
+        "75bb3363-43df-5333-89ab-cd0e9943564f",
+        "7482cf86-f779-5473-a74a-beb7a4dbebd8",
+        "6b94f33f-e5a8-52d9-aa2f-a41199137afa",
+        "5244a3f5-030e-51f4-a657-69d263bcce0e",
+        "e18605ca-2ea0-5f12-8766-037eda7955b6",
+        "6730c415-2927-5a23-8eb4-bd9ccb572926"
+      ]
+    }
+  ]
 }
