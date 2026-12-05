@@ -1,7 +1,133 @@
 {
   "version": 1,
-  "revision": "2026-11-16",
-  "categories": [],
+  "revision": "2026-12-05-classification-v1",
+  "categories": [
+    {
+      "id": "health",
+      "name": "Health & care",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "2240fbfc-23b8-5eb8-a961-1523b5d18e2c",
+        "26602dff-40d6-5a4c-9ed2-192546e7847c",
+        "45175986-8948-5934-a245-ed112b1d7a9e",
+        "fa7069e0-fc49-5970-9ece-5ea746af0177",
+        "9bade4b0-362f-5f78-aa84-56776b0879f6",
+        "f9729a77-cbfa-550a-b317-ddb53f7e70ab",
+        "466921b5-c716-5910-8269-ce78287c8ae3",
+        "08b43c4c-c0b7-538d-b20b-ea3566cd170a",
+        "aa55d18d-a439-5472-bd66-97df9f39a81c",
+        "e3a4bde5-5075-53ea-ac11-496422875ffc",
+        "1f60c715-632d-561a-aece-4fe8bdcd1a78",
+        "e53e9c08-b822-5d62-b9a8-d601c3356f70"
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education & learning",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "eecd48a9-a36c-59e1-a091-19508b1f8cb8",
+        "cc1eebe8-4886-5a99-87af-f8196cc60522",
+        "3b02b61c-7eb2-536b-ae53-74f860f63d36",
+        "fa7069e0-fc49-5970-9ece-5ea746af0177",
+        "827d2e74-d85e-5a9a-9d54-cd54a2a94878",
+        "0d99b23e-3f07-5c6e-89af-13734df01101",
+        "3a1aa568-7ddb-5476-86af-f6f556cbb5c9",
+        "f9729a77-cbfa-550a-b317-ddb53f7e70ab",
+        "fcedc9c5-206f-505f-b5ad-92b6330381e0",
+        "11436945-d0c4-5945-99af-989920348965",
+        "1c176ff7-0855-5ae6-887e-a24ac1f1972c"
+      ]
+    },
+    {
+      "id": "livelihoods",
+      "name": "Jobs & livelihoods",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "eecd48a9-a36c-59e1-a091-19508b1f8cb8",
+        "25a51b2c-1406-58e0-9e12-e6c567c13064",
+        "fa7069e0-fc49-5970-9ece-5ea746af0177",
+        "177211e4-567a-54c5-8a6a-3981e7d3acd7",
+        "eb5a1d42-8140-5fb3-9c86-43cc1ac0a9b7",
+        "593ea0e4-b86a-52ee-a98f-51f695ca86a6",
+        "2406bb29-7458-5fac-86a2-6b33077c1f25"
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Environment & climate",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "4acce860-92db-598c-b8c1-655bd1913790",
+        "ecbf51d3-e7b1-5a68-8cb7-acfb84df4629",
+        "b5680cd0-93d4-5fe4-a0f9-1287a7e7d8a9",
+        "56f004ef-1fa7-5f90-9631-301708cf496b",
+        "2406bb29-7458-5fac-86a2-6b33077c1f25"
+      ]
+    },
+    {
+      "id": "rights",
+      "name": "Rights & protection",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "45175986-8948-5934-a245-ed112b1d7a9e",
+        "d798892c-9b2d-550f-bc83-d00fec8e3554",
+        "23d79958-bdcd-5265-a5be-7f726eef42ef",
+        "593ea0e4-b86a-52ee-a98f-51f695ca86a6",
+        "88ae4bdb-8775-505d-bcc2-b6c91d805b30",
+        "aa55d18d-a439-5472-bd66-97df9f39a81c"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water & sanitation",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "3e2e5025-a646-5715-9d4b-d710a248b1c9",
+        "dc0f730f-6e57-5647-8e39-782fca038cdb"
+      ]
+    },
+    {
+      "id": "community",
+      "name": "Community development",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "86b36610-771c-528c-9ec8-35ede3c62d84",
+        "d798892c-9b2d-550f-bc83-d00fec8e3554",
+        "11436945-d0c4-5945-99af-989920348965",
+        "56f004ef-1fa7-5f90-9631-301708cf496b"
+      ]
+    },
+    {
+      "id": "digital",
+      "name": "Digital inclusion",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "eecd48a9-a36c-59e1-a091-19508b1f8cb8",
+        "1c176ff7-0855-5ae6-887e-a24ac1f1972c"
+      ]
+    },
+    {
+      "id": "nutrition",
+      "name": "Nutrition & early childhood",
+      "origin": "editorial",
+      "description": "Editorial focus classification based on application mission and overview; overlapping labels, not a rating.",
+      "applicationIds": [
+        "9bade4b0-362f-5f78-aa84-56776b0879f6",
+        "0d99b23e-3f07-5c6e-89af-13734df01101",
+        "f9729a77-cbfa-550a-b317-ddb53f7e70ab",
+        "466921b5-c716-5910-8269-ce78287c8ae3"
+      ]
+    }
+  ],
   "views": [
     {
       "id": "all-teams",
