@@ -9,7 +9,7 @@
       "max": 42,
       "direction": "higher",
       "meaning": "team-consensus-overall",
-      "source": "criteria-assessments-20261204-v1",
+      "source": "criteria-csv-20261204-v2 (all 36 completed scores reconciled)",
       "reviewIds": [
         "67174bba-6b02-5ef3-82d9-abb44ec26c6a",
         "02cb4b4e-07ab-59d8-8599-3a674919ba95",
@@ -45,7 +45,8 @@
         "6b94f33f-e5a8-52d9-aa2f-a41199137afa",
         "5244a3f5-030e-51f4-a657-69d263bcce0e",
         "e18605ca-2ea0-5f12-8766-037eda7955b6",
-        "6730c415-2927-5a23-8eb4-bd9ccb572926"
+        "6730c415-2927-5a23-8eb4-bd9ccb572926",
+        "740082bf-f2be-552c-8e69-2fdbd4d0ed91"
       ]
     }
   ]
